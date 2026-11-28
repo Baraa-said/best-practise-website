@@ -1,0 +1,10 @@
+{
+  "name": "best-practise-website",
+  "version": "1.0.0",
+  "description": "Plan a website before building it: brief interview, best-practice and Awwwards-level research, a site map and section-by-section blueprint page for approval, then the build with the design skill stack.",
+  "author": { "name": "Baraa Said", "url": "https://baraa.si" },
+  "homepage": "https://github.com/Baraa-said/best-practise-website",
+  "repository": "https://github.com/Baraa-said/best-practise-website",
+  "license": "MIT",
+  "keywords": ["website", "web-design", "sitemap", "landing-page", "ux", "planning", "awwwards"]
+}

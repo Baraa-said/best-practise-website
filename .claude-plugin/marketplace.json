@@ -1,0 +1,12 @@
+{
+  "name": "best-practise-website",
+  "description": "A Claude skill that plans a website before it builds one.",
+  "owner": { "name": "Baraa Said", "url": "https://baraa.si" },
+  "plugins": [
+    {
+      "name": "best-practise-website",
+      "source": "./",
+      "description": "Brief, research, site map and section blueprint for approval, then the build."
+    }
+  ]
+}

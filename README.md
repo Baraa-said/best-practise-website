@@ -36,7 +36,13 @@ A full sample page is in the repository:
 
 ## Install
 
-With the skills CLI:
+Inside Claude Code:
+
+```
+/plugin install best-practise-website --marketplace Baraa-said/best-practise-website
+```
+
+With the skills CLI (works for Claude Code and other agents):
 
 ```bash
 npx skills add Baraa-said/best-practise-website
@@ -111,6 +117,11 @@ New. The planning half (brief, research, structure, blueprint page) has been run
 on a test brief. The build and launch-check steps follow a process used on real sites, but
 this skill's version of them has not yet been run on a full project. Issues and pull requests
 are welcome.
+
+## Help it reach people
+
+If this skill saves you a day of planning, star the repo. Stars are how the skill
+directories and awesome lists decide what to show, so each one helps someone else find it.
 
 ## Licence
 
